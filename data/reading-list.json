@@ -1,5 +1,16 @@
 [
   {
+    "id": 1795996871374,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261129&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=230445&sendId=230445&uri=nyt%3A%2F%2Fnewsletter%2F4d97536b-eff1-5637-9e66-cde46de9ed07",
+    "title": "Yep, Cyber Monday brings new deals",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "El Cyber Monday trae más ofertas nuevas y emocionantes para los compradores.",
+    "siteName": "",
+    "dateAdded": "2026-11-30T00:01:11.374Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1795971658520,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261129&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=230434&sendId=230434&uri=nyt%3A%2F%2Fnewsletter%2F4e47ef7c-464a-518f-a8b2-d4997b129e4b",
     "title": "J. Lo pasó años en silencio. Ahora está lista para bailar",
