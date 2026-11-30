@@ -1,5 +1,16 @@
 [
   {
+    "id": 1796079662009,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261130&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=230490&sendId=230490&uri=nyt%3A%2F%2Fnewsletter%2F6b289b2d-7a25-5715-b06b-ad8e945412f4",
+    "title": "We’ve made it: Here are the last of the best Cyber Monday deals",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Los mejores descuentos del Cyber Monday aún están disponibles para aprovechar antes de que se agoten.",
+    "siteName": "",
+    "dateAdded": "2026-11-30T23:01:02.009Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796068863382,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261130&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=230477&sendId=230477&uri=nyt%3A%2F%2Fnewsletter%2F6be276c6-6e17-5b98-af14-00877318eb6d",
     "title": "The deals persist",
