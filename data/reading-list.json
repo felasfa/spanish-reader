@@ -1,5 +1,16 @@
 [
   {
+    "id": 1796047273471,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261130&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=230457&sendId=230457&uri=nyt%3A%2F%2Fnewsletter%2Fe1495346-d99e-56e5-8de2-426718552346",
+    "title": "En Opinión: El desafío de la despoblación en el mundo",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207716&li=BN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261130&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "La despoblación es un desafío global que requiere soluciones innovadoras y políticas públicas efectivas para las comunidades afectadas.",
+    "siteName": "",
+    "dateAdded": "2026-11-30T14:01:13.471Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796040061400,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261130&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=230453&sendId=230453&uri=nyt%3A%2F%2Fnewsletter%2F3c4287a7-661c-5857-a2a3-2ae12ed26259",
     "title": "Permission to build",
