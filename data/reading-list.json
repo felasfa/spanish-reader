@@ -1,5 +1,16 @@
 [
   {
+    "id": 1796040061400,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261130&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=230453&sendId=230453&uri=nyt%3A%2F%2Fnewsletter%2F3c4287a7-661c-5857-a2a3-2ae12ed26259",
+    "title": "Permission to build",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=859181&li=NN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261130&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Se necesita permiso para construir proyectos y alcanzar objetivos ambiciosos en la vida.",
+    "siteName": "",
+    "dateAdded": "2026-11-30T12:01:01.400Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1795996871374,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261129&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=230445&sendId=230445&uri=nyt%3A%2F%2Fnewsletter%2F4d97536b-eff1-5637-9e66-cde46de9ed07",
     "title": "Yep, Cyber Monday brings new deals",
