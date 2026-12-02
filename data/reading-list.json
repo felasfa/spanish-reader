@@ -1,5 +1,27 @@
 [
   {
+    "id": 1796252461392,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nk_20261202&isViewInBrowser=true&nl=nicholas-kristof&paid_regi=1&productCode=NK&segment_id=230614&sendId=230614&uri=nyt%3A%2F%2Fnewsletter%2Fc4a715cf-3803-590a-94dd-e71ee832148f",
+    "title": "Nicholas Kristof's latest: Who Cares About Distant Atrocities?",
+    "image": "https://static01.nytimes.com/email-images/NYT-Nameplate-Alerts@2x.png",
+    "summary": "Nicholas Kristof cuestiona por qué la sociedad ignora atrocidades que ocurren en lugares lejanos del mundo.",
+    "siteName": "",
+    "dateAdded": "2026-12-02T23:01:01.392Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
+    "id": 1796252461393,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261202&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=230616&sendId=230616&uri=nyt%3A%2F%2Fnewsletter%2Fdf3508bf-4db2-5145-8c06-50fb22655d6a",
+    "title": "Wonderfully floofy slippers",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Las pantuflas favoritas: cómodas, esponjosas y confiables durante más de diez años.",
+    "siteName": "",
+    "dateAdded": "2026-12-02T23:01:01.392Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796227264311,
     "url": "https://t3.newsletter.elpais.com/nl/jsp/m.jsp?c=%40VOZYUTqHCPMIWCZD%2F4T8jwE%2FBw5JGIhUMgbgwFv5cso%3D",
     "title": "México",
