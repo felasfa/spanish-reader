@@ -1,5 +1,16 @@
 [
   {
+    "id": 1796212860359,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261202&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=230571&sendId=230571&uri=nyt%3A%2F%2Fnewsletter%2F87b6e5a2-75aa-5698-a110-8439cf3f11ee",
+    "title": "Gun fight",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=859181&li=NN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261202&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Un tiroteo ocurrió durante la mañana, según el boletín titulado \"The Morning: Gun fight\".",
+    "siteName": "",
+    "dateAdded": "2026-12-02T12:01:00.359Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796166078137,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261201&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=230556&sendId=230556&uri=nyt%3A%2F%2Fnewsletter%2F004b18f7-e3d4-56c4-bddc-57846afa5ad3",
     "title": "“My favorite card game is based on the French Revolution”",
