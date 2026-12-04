@@ -1,5 +1,16 @@
 [
   {
+    "id": 1796389261270,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_sc_20261204&isViewInBrowser=true&nl=science-times&paid_regi=1&productCode=SC&segment_id=230692&sendId=230692&uri=nyt%3A%2F%2Fnewsletter%2Fd9d8536b-9419-59cc-81c1-7249aaaf63cf",
+    "title": "The cruel biology of early Alzheimer’s",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207547&li=SC&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261204&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Los cambios biológicos del Alzheimer temprano causan deterioro cognitivo cruel e irreversible en los pacientes afectados.",
+    "siteName": "",
+    "dateAdded": "2026-12-04T13:01:01.270Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796385663800,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?abVariantId=1&emc=edit_nn_20261204&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=230688&sendId=230688&uri=nyt%3A%2F%2Fnewsletter%2F8e3be203-e877-5e54-b095-81a71585de11",
     "title": "On the grill",
