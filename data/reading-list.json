@@ -1,5 +1,16 @@
 [
   {
+    "id": 1796414461002,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261204&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=230716&sendId=230716&uri=nyt%3A%2F%2Fnewsletter%2F20c61954-c81e-5502-b27a-4bff7ddeb12a",
+    "title": "Everyone deserves a great pair of gloves",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Se descubrieron guantes táctiles atractivos que permiten usar pantallas sin quitárselos.",
+    "siteName": "",
+    "dateAdded": "2026-12-04T20:01:01.002Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796392864081,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261204&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=230694&sendId=230694&uri=nyt%3A%2F%2Fnewsletter%2F032002f6-50c4-52d3-906d-1434cc68d5bf",
     "title": "La misteriosa desaparición de sir Ranulph Fiennes",
