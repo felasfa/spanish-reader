@@ -1,5 +1,16 @@
 [
   {
+    "id": 1796385663800,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?abVariantId=1&emc=edit_nn_20261204&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=230688&sendId=230688&uri=nyt%3A%2F%2Fnewsletter%2F8e3be203-e877-5e54-b095-81a71585de11",
+    "title": "On the grill",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=859181&li=NN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261204&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "No puedo resumir el boletín sin acceso al contenido del artículo. Por favor, comparte el texto completo de \"On the grill\".",
+    "siteName": "",
+    "dateAdded": "2026-12-04T12:01:03.800Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796374859646,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_ot_20261204&isViewInBrowser=true&nl=on-tech&productCode=OT&segment_id=230681&sendId=230681&uri=nyt%3A%2F%2Fnewsletter%2F4db718af-491a-5014-b0d2-1858cfd810a6",
     "title": "On Tech: Senators rebuke Nvidia’s Huang",
