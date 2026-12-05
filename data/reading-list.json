@@ -1,5 +1,16 @@
 [
   {
+    "id": 1796475660159,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nk_20261205&isViewInBrowser=true&nl=nicholas-kristof&paid_regi=1&productCode=NK&segment_id=230756&sendId=230756&uri=nyt%3A%2F%2Fnewsletter%2Fe809b108-619c-5b2f-9337-749c3f99b0a7",
+    "title": "Nicholas Kristof's latest: The New 8-Cent Solution to Starvation",
+    "image": "https://static01.nytimes.com/email-images/NYT-Nameplate-Alerts@2x.png",
+    "summary": "Nicholas Kristof propone una solución económica de ocho centavos para combatir el problema mundial de la desnutrición y el hambre.",
+    "siteName": "",
+    "dateAdded": "2026-12-05T13:01:00.159Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796472064979,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261205&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=230753&sendId=230753&uri=nyt%3A%2F%2Fnewsletter%2F956fc8e0-4b74-542c-968c-faf2cbf3cfb0",
     "title": "Annual review",
