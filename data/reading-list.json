@@ -1,5 +1,16 @@
 [
   {
+    "id": 1796562058993,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261206&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=230800&sendId=230800&uri=nyt%3A%2F%2Fnewsletter%2F11b9df6c-3ed2-5054-af29-0deb88e690fe",
+    "title": "Cookie time",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=859181&li=NN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261206&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Los cookies son un tema central en la edición matutina de hoy, invitando a disfrutar de ellos.",
+    "siteName": "",
+    "dateAdded": "2026-12-06T13:00:58.993Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796558461943,
     "url": "https://t3.newsletter.elpais.com/nl/jsp/m.jsp?c=%40gMPQpDRh759O%2F7dDkezokoSZyOa4SRhvv2bISsHq8zU%3D",
     "title": "El País Semanal",
