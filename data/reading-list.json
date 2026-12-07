@@ -1,5 +1,16 @@
 [
   {
+    "id": 1796644864923,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261207&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=230841&sendId=230841&uri=nyt%3A%2F%2Fnewsletter%2Fdc9e3be5-fbc1-59f7-bdfe-e63d1392de0c",
+    "title": "The cost of living",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=859181&li=NN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261207&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "El costo de vida continúa aumentando, afectando significativamente el presupuesto y la economía de las familias.",
+    "siteName": "",
+    "dateAdded": "2026-12-07T12:01:04.923Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796562058993,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261206&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=230800&sendId=230800&uri=nyt%3A%2F%2Fnewsletter%2F11b9df6c-3ed2-5054-af29-0deb88e690fe",
     "title": "Cookie time",
