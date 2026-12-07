@@ -1,5 +1,16 @@
 [
   {
+    "id": 1796684464691,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261207&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=230882&sendId=230882&uri=nyt%3A%2F%2Fnewsletter%2Ff39b783b-e46a-5df0-801a-8979aaa511a7",
+    "title": "Pantry-worthy boxed pancake mix",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "La mejor mezcla de panqueques comprada en tienda es práctica y lista para preparar en casa.",
+    "siteName": "",
+    "dateAdded": "2026-12-07T23:01:04.691Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796652079919,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261207&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=230850&sendId=230850&uri=nyt%3A%2F%2Fnewsletter%2Fc44722f0-0659-5034-9734-056e105e047d",
     "title": "En Opinión: ¿Qué busca Bukele en Haití?",
