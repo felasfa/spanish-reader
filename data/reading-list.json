@@ -1,5 +1,16 @@
 [
   {
+    "id": 1796857264258,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261209&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=231006&sendId=231006&uri=nyt%3A%2F%2Fnewsletter%2F6235b0e4-e156-5055-9660-9df20b209655",
+    "title": "Hundreds of cocktail glasses later … these are the best",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Se presentan once copas para cócteles consideradas las mejores después de probar cientos de opciones.",
+    "siteName": "",
+    "dateAdded": "2026-12-09T23:01:04.258Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796839276976,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nthw_20261209&isViewInBrowser=true&nl=headway&productCode=NTHW&segment_id=230979&sendId=230979&uri=nyt%3A%2F%2Fnewsletter%2F2171ce87-2b29-5b46-a466-319d25c2037d",
     "title": "Headway: Are you retiring?",
