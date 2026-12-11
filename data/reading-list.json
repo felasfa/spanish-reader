@@ -1,5 +1,16 @@
 [
   {
+    "id": 1797004866376,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261211&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=231108&sendId=231108&uri=nyt%3A%2F%2Fnewsletter%2F0c46b381-8104-5b4f-9035-27ac32a1cdc7",
+    "title": "Wirecutter’s all-time favorites",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Las mejores cincuenta recomendaciones de productos favoritos de todos los tiempos según Wirecutter.",
+    "siteName": "",
+    "dateAdded": "2026-12-11T16:01:06.376Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1796994078369,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261211&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=231095&sendId=231095&uri=nyt%3A%2F%2Fnewsletter%2F365b502b-1feb-5da5-83ab-547b74753b33",
     "title": "Un regreso imprevisto a Guatemala",
