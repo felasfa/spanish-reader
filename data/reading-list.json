@@ -1,5 +1,27 @@
 [
   {
+    "id": 1797084076526,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261212&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=231157&sendId=231157&uri=nyt%3A%2F%2Fnewsletter%2F3c830192-73d7-5d6a-abc2-23bf515db336",
+    "title": "El bienestar se oculta en lugares inesperados",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207716&li=BN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261212&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "El bienestar surge en lugares inesperados cuando aprendemos a observar y valorar lo que nos rodea cotidianamente.",
+    "siteName": "",
+    "dateAdded": "2026-12-12T14:01:16.526Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
+    "id": 1797084076527,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261212&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=231167&sendId=231167&uri=nyt%3A%2F%2Fnewsletter%2F5faadb1e-9835-5cea-88d3-cd26a108f0b2",
+    "title": "The very best sweatpants and sweatshirts",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Los mejores pantalones y sudaderas deportivas para usar cómodo todos los días.",
+    "siteName": "",
+    "dateAdded": "2026-12-12T14:01:16.526Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1797076885947,
     "url": "https://t3.newsletter.elpais.com/nl/jsp/m.jsp?c=%40ucNgxef0lCo6ru5qU9nDanBPr96xeiRImD%2B5LCXtPes%3D",
     "title": "Babelia",
