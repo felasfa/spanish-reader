@@ -1,5 +1,16 @@
 [
   {
+    "id": 1797170476966,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261213&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=231195&sendId=231195&uri=nyt%3A%2F%2Fnewsletter%2F4e12b2cd-d05b-5475-822f-85f336f88298",
+    "title": "Sweaters for all",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Siete suéteres perfectos para regalar, disponibles en diferentes estilos para todos los gustos.",
+    "siteName": "",
+    "dateAdded": "2026-12-13T14:01:16.966Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1797166863227,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261213&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=231192&sendId=231192&uri=nyt%3A%2F%2Fnewsletter%2F02c464ed-1c8f-56b1-8d81-47385f732350",
     "title": "Art in unexpected places",
