@@ -1,5 +1,16 @@
 [
   {
+    "id": 1797249672805,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261214&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=231227&sendId=231227&uri=nyt%3A%2F%2Fnewsletter%2Fcf2bf5b1-ad17-5113-bdc5-91c52ae10e86",
+    "title": "Trump’s oil man",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=859181&li=NN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261214&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Trump designa a un hombre de la industria petrolera en su administración.",
+    "siteName": "",
+    "dateAdded": "2026-12-14T12:01:12.805Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1797170476966,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261213&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=231195&sendId=231195&uri=nyt%3A%2F%2Fnewsletter%2F4e12b2cd-d05b-5475-822f-85f336f88298",
     "title": "Sweaters for all",
