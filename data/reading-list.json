@@ -1,5 +1,16 @@
 [
   {
+    "id": 1797422474573,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261216&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=231344&sendId=231344&uri=nyt%3A%2F%2Fnewsletter%2Ffff4699b-2fa9-53be-acfb-e60f8ae5005c",
+    "title": "At the summit",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=859181&li=NN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261216&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "En la cumbre del G20 se reúnen líderes mundiales para discutir asuntos económicos y políticos internacionales relevantes.",
+    "siteName": "",
+    "dateAdded": "2026-12-16T12:01:14.573Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1797368472999,
     "url": "https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html?algo=combo_bert_hl_sm_bd_unique_triton_clicks_decay_96_50_ranks_no_newsletters&emc=edit_hh_20261215&fellback=false&imp_id=4366007158801379&nl=well&nlt=personalized_content_block_standard&pool=programmingnode%2Fe1f22e62-8dba-51f4-87bc-e552a87bb958&req_id=6690469871300382&segment_id=231313&surface=well-nl&variant=0_only_variant",
     "title": "Well: 5 stories you might have missed",
