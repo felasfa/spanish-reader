@@ -1,5 +1,27 @@
 [
   {
+    "id": 1797598884008,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_sc_20261218&isViewInBrowser=true&nl=science-times&paid_regi=1&productCode=SC&segment_id=231471&sendId=231471&uri=nyt%3A%2F%2Fnewsletter%2F9f642261-8e78-58c1-811c-da9b69e9d62f",
+    "title": "Science Times: 9 ways science is under siege",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207547&li=SC&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261218&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "La ciencia enfrenta nueve desafíos significativos que amenazan su credibilidad y desarrollo en la sociedad actual.",
+    "siteName": "",
+    "dateAdded": "2026-12-18T13:01:24.008Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
+    "id": 1797598884009,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261218&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=231472&sendId=231472&uri=nyt%3A%2F%2Fnewsletter%2F9bcf6a54-c523-5f4f-882d-4130fd3dca90",
+    "title": "Lo mejor de 2026",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207716&li=BN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261218&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "En 2026 se esperan avances tecnológicos, culturales y científicos que transformarán positivamente la sociedad global.",
+    "siteName": "",
+    "dateAdded": "2026-12-18T13:01:24.008Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1797595268935,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261218&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=231468&sendId=231468&uri=nyt%3A%2F%2Fnewsletter%2F813a31fc-a47d-5e31-a25d-2e7d69156f52",
     "title": "What to cook",
