@@ -1,5 +1,16 @@
 [
   {
+    "id": 1797688865329,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261219&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=231575&sendId=231575&uri=nyt%3A%2F%2Fnewsletter%2F2ef78765-7949-5962-a032-4a3d77492cc9",
+    "title": "Dozens of snow boots later … these are the best",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Se presentan doce botas de invierno seleccionadas como las mejores después de probar numerosas opciones.",
+    "siteName": "",
+    "dateAdded": "2026-12-19T14:01:05.329Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1797685268339,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nk_20261219&isViewInBrowser=true&nl=nicholas-kristof&paid_regi=1&productCode=NK&segment_id=231534&sendId=231534&uri=nyt%3A%2F%2Fnewsletter%2Fcbf77e5c-7c39-5b95-b09e-9ba98f88ca11",
     "title": "Nicholas Kristof's latest: ‘It’s Hard to See the Heart of Christ’",
