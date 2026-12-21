@@ -1,5 +1,16 @@
 [
   {
+    "id": 1797894071146,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261221&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=231813&sendId=231813&uri=nyt%3A%2F%2Fnewsletter%2Fc4d5e14f-cc0b-5812-b010-2fe95628e163",
+    "title": "Wirecutter’s 100 most popular kitchen picks, according to readers",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Los utensilios de cocina más populares según los lectores de Wirecutter este año.",
+    "siteName": "",
+    "dateAdded": "2026-12-21T23:01:11.146Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1797861674190,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261221&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=231786&sendId=231786&uri=nyt%3A%2F%2Fnewsletter%2Fdb93e9c7-1c6c-5c9f-b2e4-b58955b3510f",
     "title": "En Opinión: El costo humano de los regalos de Navidad",
