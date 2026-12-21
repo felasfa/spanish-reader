@@ -1,5 +1,16 @@
 [
   {
+    "id": 1797861674190,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261221&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=231786&sendId=231786&uri=nyt%3A%2F%2Fnewsletter%2Fdb93e9c7-1c6c-5c9f-b2e4-b58955b3510f",
+    "title": "En Opinión: El costo humano de los regalos de Navidad",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207716&li=BN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261221&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "La Navidad tiene un costo humano significativo detrás de los regalos que intercambiamos durante las festividades.",
+    "siteName": "",
+    "dateAdded": "2026-12-21T14:01:14.190Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1797854469116,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261221&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=231777&sendId=231777&uri=nyt%3A%2F%2Fnewsletter%2Fcbc4219a-a4c1-5397-864b-4d16882873fd",
     "title": "The eyewitness",
