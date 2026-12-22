@@ -1,5 +1,16 @@
 [
   {
+    "id": 1797948073390,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261222&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=231829&sendId=231829&uri=nyt%3A%2F%2Fnewsletter%2F266ff817-5bb9-516f-8f0d-29ae5bc19dd6",
+    "title": "The World: El nuevo dominio de EE. UU. sobre Cuba",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207716&li=BN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261222&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Estados Unidos asume un nuevo dominio sobre Cuba tras cambios políticos y económicos significativos en la región.",
+    "siteName": "",
+    "dateAdded": "2026-12-22T14:01:13.390Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1797940872172,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261222&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=231825&sendId=231825&uri=nyt%3A%2F%2Fnewsletter%2F9c50aa8b-ee64-5c67-9399-1a67473f4316",
     "title": "War stories",
