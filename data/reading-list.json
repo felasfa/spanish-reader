@@ -1,5 +1,16 @@
 [
   {
+    "id": 1798027272776,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261223&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=231882&sendId=231882&uri=nyt%3A%2F%2Fnewsletter%2F3623fd89-f35d-59a1-9734-b5f8757c80df",
+    "title": "Sales report",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=859181&li=NN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261223&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "El informe matutino presenta los datos de ventas del período analizado para evaluar el desempeño comercial.",
+    "siteName": "",
+    "dateAdded": "2026-12-23T12:01:12.776Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1797973270405,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nk_20261222&isViewInBrowser=true&nl=nicholas-kristof&paid_regi=1&productCode=NK&segment_id=231859&sendId=231859&uri=nyt%3A%2F%2Fnewsletter%2F7f799055-10ba-5907-bde3-b45dd0d4907b",
     "title": "The video I want Elon Musk to see",
