@@ -1,5 +1,38 @@
 [
   {
+    "id": 1798066869081,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nk_20261223&isViewInBrowser=true&nl=nicholas-kristof&paid_regi=1&productCode=NK&segment_id=231919&sendId=231919&uri=nyt%3A%2F%2Fnewsletter%2F80f90065-86e8-5363-9d53-213a0bf13de7",
+    "title": "Nicholas Kristof's latest: ‘Education Is Better Than Eating’",
+    "image": "https://static01.nytimes.com/email-images/NYT-Nameplate-Alerts@2x.png",
+    "summary": "Nicholas Kristof argumenta que la educación es más valiosa y beneficiosa que la alimentación para el desarrollo humano.",
+    "siteName": "",
+    "dateAdded": "2026-12-23T23:01:09.081Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
+    "id": 1798066869082,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_dww_20261223&isViewInBrowser=true&nl=david-wallace-wells&productCode=DWW&segment_id=231920&sendId=231920&uri=nyt%3A%2F%2Fnewsletter%2F3c2957b1-7ec6-5f1b-bd6b-477f5e19bfee",
+    "title": "When can we say we overreacted about smartphones?",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=876953&li=DWW&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261223&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Los expertos cuestionan si la sociedad exageró en sus preocupaciones sobre el uso excesivo de teléfonos inteligentes.",
+    "siteName": "",
+    "dateAdded": "2026-12-23T23:01:09.081Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
+    "id": 1798066869083,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261223&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=231921&sendId=231921&uri=nyt%3A%2F%2Fnewsletter%2Fb1dde547-633e-5e78-aca7-7f8173117f94",
+    "title": "Clean your dishwasher filter. Trust us.",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Limpia el filtro de tu lavavajillas regularmente para extender su vida útil.",
+    "siteName": "",
+    "dateAdded": "2026-12-23T23:01:09.081Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1798045274662,
     "url": "https://t3.newsletter.elpais.com/nl/jsp/m.jsp?c=%40TAlKhfH5ELyOJ5tHoVT3yPYoMsWumZhEbnVTtZoW6MQ%3D",
     "title": "Planeta Futuro",
