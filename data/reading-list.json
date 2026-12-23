@@ -1,5 +1,16 @@
 [
   {
+    "id": 1798034471282,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261223&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=231885&sendId=231885&uri=nyt%3A%2F%2Fnewsletter%2F4f094fd8-99ad-5f27-9474-9a1fb8f46c3f",
+    "title": "Chile y el caso de los ‘bomberos incendiarios’",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207716&li=BN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261223&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "En Chile, investigadores descubrieron que algunos bomberos provocaban incendios para intervenir y recibir reconocimiento público.",
+    "siteName": "",
+    "dateAdded": "2026-12-23T14:01:11.282Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1798027272776,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261223&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=231882&sendId=231882&uri=nyt%3A%2F%2Fnewsletter%2F3623fd89-f35d-59a1-9734-b5f8757c80df",
     "title": "Sales report",
