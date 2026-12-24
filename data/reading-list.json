@@ -1,5 +1,27 @@
 [
   {
+    "id": 1798113670428,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261224&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=231929&sendId=231929&uri=nyt%3A%2F%2Fnewsletter%2Fe9d1ff35-34d7-5220-9108-a33e54b28b67",
+    "title": "Stormy weather",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=859181&li=NN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261224&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Se esperan tormentas y mal tiempo en las próximas horas, afectando varias regiones.",
+    "siteName": "",
+    "dateAdded": "2026-12-24T12:01:10.428Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
+    "id": 1798113670429,
+    "url": "http://m4.novedades.elpais.com/nl/jsp/m.jsp?c=%40QD%2BrDQRAxI0rQT1jE%2FeduKsD8OpJv5F57B1OBHJUJtY%3D&mid=DM865352&bid=1059838601",
+    "title": "EL PAÍS Vinos x Lacrima | Navidad entre copas",
+    "image": "https://img.mailinblue.com/10733608/images/content_library/original/6af5a89d82bf6cfce042d255.png",
+    "summary": "El vino es la solución perfecta para disfrutar de la Navidad en familia y amigos.",
+    "siteName": "",
+    "dateAdded": "2026-12-24T12:01:10.428Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1798066869081,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nk_20261223&isViewInBrowser=true&nl=nicholas-kristof&paid_regi=1&productCode=NK&segment_id=231919&sendId=231919&uri=nyt%3A%2F%2Fnewsletter%2F80f90065-86e8-5363-9d53-213a0bf13de7",
     "title": "Nicholas Kristof's latest: ‘Education Is Better Than Eating’",
