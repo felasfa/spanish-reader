@@ -1,5 +1,27 @@
 [
   {
+    "id": 1798120871434,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261224&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=231931&sendId=231931&uri=nyt%3A%2F%2Fnewsletter%2F65abeda3-5465-5830-9a65-9b239d38fbb4",
+    "title": "Costa Rica y los desafíos a la democracia",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207716&li=BN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261224&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Costa Rica enfrenta importantes desafíos para fortalecer y proteger sus instituciones democráticas en la actualidad.",
+    "siteName": "",
+    "dateAdded": "2026-12-24T14:01:11.434Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
+    "id": 1798120871435,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261224&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=231939&sendId=231939&uri=nyt%3A%2F%2Fnewsletter%2F8182f73a-41ac-544a-906b-0be0695a8044",
+    "title": "We taste-tested 17 bourbons",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Se degustaron diecisiete bourbones para determinar cuál es el mejor.",
+    "siteName": "",
+    "dateAdded": "2026-12-24T14:01:11.434Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1798113670428,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261224&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=231929&sendId=231929&uri=nyt%3A%2F%2Fnewsletter%2Fe9d1ff35-34d7-5220-9108-a33e54b28b67",
     "title": "Stormy weather",
