@@ -1,5 +1,27 @@
 [
   {
+    "id": 1798293670184,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261226&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=232003&sendId=232003&uri=nyt%3A%2F%2Fnewsletter%2F831d0668-968c-5f62-b8ae-940732ea9220",
+    "title": "Pequeñas maneras de conectar con los demás",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207716&li=BN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261226&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Crear conexiones significativas con otros requiere gestos pequeños pero genuinos de atención y empatía diaria.",
+    "siteName": "",
+    "dateAdded": "2026-12-26T14:01:10.184Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
+    "id": 1798293670185,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261226&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=232012&sendId=232012&uri=nyt%3A%2F%2Fnewsletter%2F62b9c5ef-c2ff-5982-b8d7-4607aaeb4f54",
+    "title": "100 of our most popular style picks",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Los cien estilos y prendas más populares y destacados del año según la revista.",
+    "siteName": "",
+    "dateAdded": "2026-12-26T14:01:10.184Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1798290069071,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nk_20261226&isViewInBrowser=true&nl=nicholas-kristof&paid_regi=1&productCode=NK&segment_id=232001&sendId=232001&uri=nyt%3A%2F%2Fnewsletter%2F8de77501-1374-53db-86dd-988ad37fb57f",
     "title": "Nicholas Kristof's latest: Fixing American Education, One Child at a Time",
