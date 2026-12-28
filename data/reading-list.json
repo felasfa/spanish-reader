@@ -1,5 +1,27 @@
 [
   {
+    "id": 1798459271061,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20261228&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=232070&sendId=232070&uri=nyt%3A%2F%2Fnewsletter%2F2f21bd40-eb92-5666-a46b-6ea1450d8bae",
+    "title": "Trump dice que EE. UU. lanzó un ataque contra Cuba",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207716&li=BN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261228&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Trump afirma que Estados Unidos realizó un ataque militar contra Cuba.",
+    "siteName": "",
+    "dateAdded": "2026-12-28T12:01:11.061Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
+    "id": 1798459271062,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261228&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=232071&sendId=232071&uri=nyt%3A%2F%2Fnewsletter%2F67e2cac5-f779-5c92-9d6b-57ae4d2e975e",
+    "title": "U.S. strikes on Cuba",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=859181&li=NN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261228&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Estados Unidos realiza ataques contra Cuba en una operación militar de significancia geopolítica.",
+    "siteName": "",
+    "dateAdded": "2026-12-28T12:01:11.061Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1798376469508,
     "url": "https://www.google.com/travel/flights/unsupported?tfs=CA0QAhowEgoyMDI3LTAyLTEwagcIARIDSUFEagcIARIDRENBagcIARIDQldJcgcIARIDU0pPGjASCjIwMjctMDItMTRqBwgBEgNTSk9yBwgBEgNJQURyBwgBEgNEQ0FyBwgBEgNCV0lAAUABSAFSA1VTRHp0Q2pSSVJHMXFVWGhrV2tkV04ydEJWalUzY0hkQ1J5MHRMUzB0TFMwdExYZG1abkl5TjBGQlFVRkJSM040UVU5VlRYUTROVlZCRWd0QlZqWTFOWHhCVmpZMU5Sb0xDSXFyQkJBQ0dnTlZVMFE0SFhDS3F3UT3IAQA&curr=USD&utm_source=FLRE&utm_medium=EMAIL&utm_campaign=PC&utm_content=MDP&ucpp=Cq8DaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS90cmF2ZWwvZmxpZ2h0cz90ZnM9Q0EwUUFob3dFZ295TURJM0xUQXlMVEV3YWdjSUFSSURTVUZFYWdjSUFSSURSRU5CYWdjSUFSSURRbGRKY2djSUFSSURVMHBQR2pBU0NqSXdNamN0TURJdE1UUnFCd2dCRWdOVFNrOXlCd2dCRWdOSlFVUnlCd2dCRWdORVEwRnlCd2dCRWdOQ1YwbEFBVUFCU0FGU0ExVlRSSHAwUTJwU1NWSkhNWEZWV0doclYydGtWMDR5ZEVKV2FsVXpZMGhrUTFKNU1IUk1VekIwVEZNd2RFeFlaRzFhYmtsNVRqQkdRbEZWUmtKU00wNDBVVlU1VmxSWVVUUk9WbFpDUldkMFFsWnFXVEZPV0hoQ1ZtcFpNVTVTYjB4RFNYRnlRa0pCUTBkblRsWlZNRkUwU0ZoRFMzRjNVVDNJQVFBJmN1cnI9VVNEJnV0bV9zb3VyY2U9RkxSRSZ1dG1fbWVkaXVtPUVNQUlMJnV0bV9jYW1wYWlnbj1QQyZ1dG1fY29udGVudD1NRFA",
     "title": "Google Vuelos",
