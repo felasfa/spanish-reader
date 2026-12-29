@@ -1,5 +1,16 @@
 [
   {
+    "id": 1798585272429,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261229&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=232142&sendId=232142&uri=nyt%3A%2F%2Fnewsletter%2F42c90e42-b8bb-5ab6-abcd-59deca015e57",
+    "title": "Limited phone storage? Try this.",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Un truco para liberar espacio en el almacenamiento de tu teléfono cuando el espacio es limitado.",
+    "siteName": "",
+    "dateAdded": "2026-12-29T23:01:12.429Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1798545671820,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261229&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=232109&sendId=232109&uri=nyt%3A%2F%2Fnewsletter%2Feb2570d5-b02c-5691-b450-3f401d68430b",
     "title": "Cuba libre?",
