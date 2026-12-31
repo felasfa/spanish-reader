@@ -1,5 +1,16 @@
 [
   {
+    "id": 1798736471902,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20261231&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=232207&sendId=232207&uri=nyt%3A%2F%2Fnewsletter%2Fd9c8b336-8536-5a52-845e-0a48e9dd2cd1",
+    "title": "Wirecutter’s 100 most popular products of 2026",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "Los cien productos más populares seleccionados por Wirecutter durante el año dos mil veintiséis.",
+    "siteName": "",
+    "dateAdded": "2026-12-31T17:01:11.902Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1798732873983,
     "url": "https://t3.newsletter.elpais.com/nl/jsp/m.jsp?c=%40QXF4hQOMCJzKK1YGiGyNobMGMQX2jCiwhwjzJI8zX28%3D",
     "title": "america_2",
