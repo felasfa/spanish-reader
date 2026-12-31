@@ -1,5 +1,38 @@
 [
   {
+    "id": 1798718473894,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20261231&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=232192&sendId=232192&uri=nyt%3A%2F%2Fnewsletter%2F198b7b76-a14e-5f35-a564-3b508adad97d",
+    "title": "What you followed",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=859181&li=NN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20261231&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "El boletín matutino resume los temas que los lectores siguieron y estuvieron atentos durante el día.",
+    "siteName": "",
+    "dateAdded": "2026-12-31T12:01:13.894Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
+    "id": 1798718473896,
+    "url": "http://m4.novedades.elpais.com/nl/jsp/m.jsp?c=%40uYToGlLrT%2F8p0d%2BA5%2BpuSM3THxp3riqRljYJaxCEO2c%3D&mid=DM869005&bid=1089553059",
+    "title": "EL PAÍS Vinos x Lacrima | Navidad entre copas",
+    "image": "https://img.mailinblue.com/10733608/images/content_library/original/6af5a89d82bf6cfce042d255.png",
+    "summary": "La Navidad se celebra con vinos seleccionados, ofreciendo una guía completa para elegir las mejores opciones.",
+    "siteName": "",
+    "dateAdded": "2026-12-31T12:01:13.895Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
+    "id": 1798718473897,
+    "url": "https://www.google.com/travel/flights/unsupported?tfs=CA0QAhowEgoyMDI3LTAyLTEwagcIARIDSUFEagcIARIDRENBagcIARIDQldJcgcIARIDU0pPGjASCjIwMjctMDItMTRqBwgBEgNTSk9yBwgBEgNJQURyBwgBEgNEQ0FyBwgBEgNCV0lAAUABSAFSA1VTRHp0Q2pSSU9IQkJSVFEzZW5sVE9GbEJSVVo0TkhkQ1J5MHRMUzB0TFMwdExYZGlZbVp0TkVGQlFVRkJSM015VVROblRXSm5jVXRCRWd0QlZqWTFOWHhCVmpZMU5Sb0xDSXFyQkJBQ0dnTlZVMFE0SFhDS3F3UT3IAQA&curr=USD&utm_source=FLRE&utm_medium=EMAIL&utm_campaign=PC&utm_content=MDP&ucpp=Cq8DaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS90cmF2ZWwvZmxpZ2h0cz90ZnM9Q0EwUUFob3dFZ295TURJM0xUQXlMVEV3YWdjSUFSSURTVUZFYWdjSUFSSURSRU5CYWdjSUFSSURRbGRKY2djSUFSSURVMHBQR2pBU0NqSXdNamN0TURJdE1UUnFCd2dCRWdOVFNrOXlCd2dCRWdOSlFVUnlCd2dCRWdORVEwRnlCd2dCRWdOQ1YwbEFBVUFCU0FGU0ExVlRSSHAwUTJwU1NVOUlRa0pTVkZFelpXNXNWRTlHYkVKU1ZWbzBUa2hrUTFKNU1IUk1VekIwVEZNd2RFeFlaR2xaYlZwMFRrVkdRbEZWUmtKU00wMTVWVlJPYmxSWFNtNWpWWFJDUldkMFFsWnFXVEZPV0hoQ1ZtcFpNVTVTYjB4RFNYRnlRa0pCUTBkblRsWlZNRkUwU0ZoRFMzRjNVVDNJQVFBJmN1cnI9VVNEJnV0bV9zb3VyY2U9RkxSRSZ1dG1fbWVkaXVtPUVNQUlMJnV0bV9jYW1wYWlnbj1QQyZ1dG1fY29udGVudD1NRFA",
+    "title": "Google Vuelos",
+    "image": "https://www.gstatic.com/travel-reengagement/price_down_2x.png",
+    "summary": "El vuelo rastreado a San José bajó de $1,450 a $1,306, representando una reducción de precio.",
+    "siteName": "",
+    "dateAdded": "2026-12-31T12:01:13.895Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1798711274575,
     "url": "http://m4.novedades.elpais.com/nl/jsp/m.jsp?c=%40q1KzK0NsObD0A1FSU1ZFjMElBPV1ZZG1TjOjNY0VB30%3D&mid=DM874349&bid=1089385337",
     "title": "EL PAÍS",
