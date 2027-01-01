@@ -1,5 +1,27 @@
 [
   {
+    "id": 1798808472790,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_sc_20270101&isViewInBrowser=true&nl=science-times&paid_regi=1&productCode=SC&segment_id=232237&sendId=232237&uri=nyt%3A%2F%2Fnewsletter%2Fe0277120-b2de-5844-8039-26ff7b1dd5c4",
+    "title": "It’s the end of the world as we know it, again",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207547&li=SC&m=1482f2b122b4c258bd67a395fb7cb30b&p=20270101&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "Nuevamente se declara el fin del mundo, una narrativa recurrente en la cobertura científica contemporánea.",
+    "siteName": "",
+    "dateAdded": "2027-01-01T13:01:12.790Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
+    "id": 1798808472791,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_bn_20270101&first_send=0&isViewInBrowser=true&nl=el-times&productCode=BN&segment_id=232238&sendId=232238&uri=nyt%3A%2F%2Fnewsletter%2F962284e6-b3ba-5b11-9137-6e25f4a46d2e",
+    "title": "Hola, 2027",
+    "image": "https://liveintent.newyorktimesinfo.com/imp?s=207716&li=BN&m=1482f2b122b4c258bd67a395fb7cb30b&p=20270101&stpe=default&li_coord=desktop&collapse_width=600",
+    "summary": "No puedo ver el contenido del boletín \"Hola, 2027\" que mencionas. Por favor, comparte el texto del boletín para que pueda escribir una frase resumen.",
+    "siteName": "",
+    "dateAdded": "2027-01-01T13:01:12.790Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1798804871295,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20270101&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=232234&sendId=232234&uri=nyt%3A%2F%2Fnewsletter%2Fc7df116f-2d02-59a1-9769-f9e481e9a6ba",
     "title": "Your anti-resolutions",
