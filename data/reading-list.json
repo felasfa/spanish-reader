@@ -1,5 +1,16 @@
 [
   {
+    "id": 1798894873392,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nk_20270102&isViewInBrowser=true&nl=nicholas-kristof&paid_regi=1&productCode=NK&segment_id=232273&sendId=232273&uri=nyt%3A%2F%2Fnewsletter%2F2f7fa1c4-9213-52cb-b523-550006ea3b20",
+    "title": "Nicholas Kristof's latest: Why 2026 Was One of the Best Years in Human History",
+    "image": "https://static01.nytimes.com/email-images/NYT-Nameplate-Alerts@2x.png",
+    "summary": "Nicholas Kristof argumenta que 2026 fue uno de los mejores años en la historia humana.",
+    "siteName": "",
+    "dateAdded": "2027-01-02T13:01:13.392Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1798891274976,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nn_20270102&isViewInBrowser=true&nl=the-morning&paid_regi=1&productCode=NN&segment_id=232272&sendId=232272&uri=nyt%3A%2F%2Fnewsletter%2F3d6dcd90-6dd1-5ff5-9c1b-daa319c8fc4d",
     "title": "Return to war",
