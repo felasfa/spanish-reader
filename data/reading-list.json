@@ -1,5 +1,16 @@
 [
   {
+    "id": 1798898474408,
+    "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_wcd_20270102&first_send=0&isViewInBrowser=true&nl=the-recommendation&productCode=WCD&segment_id=232278&sendId=232278&uri=nyt%3A%2F%2Fnewsletter%2F7f65496c-a6a4-5527-a4c9-7f0e8186a51a",
+    "title": "8 delicious seltzers and sparkling waters",
+    "image": "https://static.nytimes.com/email-images/Email%20Headers%20-%20The%20Recommendation.png",
+    "summary": "El artículo presenta ocho opciones deliciosas de aguas con gas y bebidas espumosas de excelente calidad.",
+    "siteName": "",
+    "dateAdded": "2027-01-02T14:01:14.408Z",
+    "read": false,
+    "source": "gmail"
+  },
+  {
     "id": 1798894873392,
     "url": "https://messaging-custom-newsletters.nytimes.com/dynamic/render?emc=edit_nk_20270102&isViewInBrowser=true&nl=nicholas-kristof&paid_regi=1&productCode=NK&segment_id=232273&sendId=232273&uri=nyt%3A%2F%2Fnewsletter%2F2f7fa1c4-9213-52cb-b523-550006ea3b20",
     "title": "Nicholas Kristof's latest: Why 2026 Was One of the Best Years in Human History",
